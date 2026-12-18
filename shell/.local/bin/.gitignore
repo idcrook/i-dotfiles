@@ -1,6 +1,7 @@
 __pycache__
 /autopep8
 /black
+/blackd-format
 /black-primer
 /blackd
 /flake8
